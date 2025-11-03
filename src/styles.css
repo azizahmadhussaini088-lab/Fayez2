@@ -1,0 +1,20 @@
+/* Simple CSS for Faiz Jan Gul personal site */
+:root{
+  --bg:#f7f8fb; --card:#ffffff; --text:#0b1220; --muted:#6b7280; --accent:#2563eb;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:var(--bg); color:var(--text);}
+.container{max-width:1000px;margin:24px auto;padding:0 16px}
+.site-header{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+.brand{font-weight:700;font-size:18px}
+.nav a{margin-left:12px;text-decoration:none;color:var(--muted)}
+.nav a.active{color:var(--accent);font-weight:600}
+.card{background:var(--card);padding:14px;border-radius:8px;box-shadow:0 6px 18px rgba(11,17,34,0.04);margin-top:12px}
+.skills{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.skill{background:rgba(37,99,235,0.08);padding:6px 8px;border-radius:6px;color:var(--accent);font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin-top:12px}
+.btn{background:var(--accent);color:white;border:none;padding:8px 10px;border-radius:8px;cursor:pointer}
+.site-footer{padding:24px 0;text-align:center;color:var(--muted);margin-top:28px}
+.contact-form input,.contact-form textarea{width:100%;padding:10px;border:1px solid #e6e9ef;border-radius:8px;margin-bottom:8px}
+.success{background:#ecfdf5;color:#065f46;padding:10px;border-radius:8px}
+@media(max-width:720px){.nav a{display:inline-block;margin:6px 8px 0 0}}
